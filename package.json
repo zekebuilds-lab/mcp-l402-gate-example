@@ -1,0 +1,28 @@
+{
+  "name": "mcp-l402-gate-example",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Minimal MCP server demonstrating @powforge/mcp-l402-gate. One tool: bitcoin_data, gated by L402 invoice plus Depth-of-Identity score.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@powforge/mcp-l402-gate": "^0.1.1",
+    "express": "^4.21.0"
+  },
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "l402",
+    "lightning",
+    "powforge",
+    "depth-of-identity"
+  ],
+  "homepage": "https://powforge.dev/mcp"
+}
